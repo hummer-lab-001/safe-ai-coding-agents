@@ -2,7 +2,7 @@
 
 # Safe AI Coding Agents（AIに安全に仕事を任せる講座）
 
-**[HUMMER／ハマー教授](https://dao.newxus.jp/dao/)**（[WebMCPT](https://github.com/hummer-lab-001/webmcpt-trust-standards) 提唱者）の無料講座です。
+**[HUMMER／ハマー教授](https://dao.newxus.jp/dao/)**（日本・東京／[WebMCPT](https://github.com/hummer-lab-001/webmcpt-trust-standards) 提唱者）の無料講座です。
 
 **パソコンの中で命令を動かすAIと、安全に働く方法を学びます。偽のデータで自分の守りを試し、守れない所を見つけて、強くします。**
 

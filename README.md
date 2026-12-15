@@ -2,7 +2,7 @@
 
 # Safe AI Coding Agents
 
-A free course by **[Professor HUMMER](https://dao.newxus.jp/dao/)**, proposer of [WebMCPT](https://github.com/hummer-lab-001/webmcpt-trust-standards)
+A free course by **[Professor HUMMER](https://dao.newxus.jp/dao/)** in Tokyo, Japan, proposer of [WebMCPT](https://github.com/hummer-lab-001/webmcpt-trust-standards)
 
 **Learn to work safely with an AI that runs commands on your computer. You test your own protection with fake data, find what it does not cover, and make it stronger.**
 
