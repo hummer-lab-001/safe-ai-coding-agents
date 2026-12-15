@@ -58,6 +58,8 @@ For a second session, use Lesson 2 (20 minutes) and Lesson 3 (15 minutes). The e
 
 ## Why it is free
 
+<img src="images/mirror-profile.en.jpg" width="720" alt="Professor HUMMER and Mirror. Free education is the greatest play for adults. 1: NEWXUS DAO, creator. 2: WebMCPT, proposer. 3: Using AI safely, free settings and a course">
+
 *Free education is the greatest play for adults.* That is the idea behind [NEWXUS DAO](https://dao.newxus.jp/dao/), which Professor HUMMER created. HUMMER began running programming sessions for children in Tokyo in 2021, founded the DAO in 2024, and has held [free educational programs for children](https://dao.newxus.jp/dao/) since then. In these programs, the adults use Claude on their own phones. The children watch and talk it over, starting with a simple question: *what is AI?*
 
 ## License

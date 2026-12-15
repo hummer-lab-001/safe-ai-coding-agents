@@ -58,6 +58,8 @@ HUMMER教授やAnthropicが、その研修を認めたように見える書き�
 
 ## なぜ無料なのか
 
+<img src="images/mirror-profile.ja.jpg" width="720" alt="ハマー教授とミラーさん。無償教育は大人の最高の遊び。1 NEWXUS DAO 創造主、2 WebMCPT 提唱者、3 AIを安全に使う（無料の設定と講座）">
+
 「無償教育は大人の最高の遊び」。HUMMER教授が創った [NEWXUS DAO](https://dao.newxus.jp/dao/) の考えです。2021年に都内で子どものプログラミング体験を始め、2024年にDAOを創業し、同じ年から[無償の子ども教育プログラムの講習](https://dao.newxus.jp/dao/)を開いています。講習では、大人が自分の携帯でClaudeを使い、子どもたちはそれを見ながら「AIとは何か」から話し合います。
 
 ## 利用の条件
